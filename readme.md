@@ -1,7 +1,5 @@
 Welcome to Little Lemon Capstone Project, the last django framework application in the Meta Backend Developer professional certificate.
 
-I'm proud to say that this application passed all the requirements and allowed to me to obtain said professional certificate on the May 22, 2025.
-
 To test this application you'll be required to:
 1. Clone the git repo
 2. Create a virtual environment 
